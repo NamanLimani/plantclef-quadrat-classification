@@ -1,0 +1,6 @@
+stage,epoch,train_loss,val_macro_f1
+baseline,1,0.239,0.358
+baseline,2,0.2474,0.416
+fine_tune,1,0.1525,0.561
+fine_tune,2,0.101,0.607
+fine_tune,3,0.1145,0.629

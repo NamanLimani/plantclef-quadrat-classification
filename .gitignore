@@ -1,0 +1,14 @@
+# Ignore large data files and raw datasets
+data/*.zip
+*.ckpt
+
+# Ignore all OneDrive sync metadata (optional safety)
+*.tmp
+*.lnk
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter Notebook junk
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

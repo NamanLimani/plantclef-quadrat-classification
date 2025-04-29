@@ -1,0 +1,8 @@
+{
+  "backbone": "vit_base_patch14_reg4_dinov2",
+  "input_resolution": "518x518",
+  "batch_size": 8,
+  "optim": "AdamW",
+  "lr_initial": 1e-05,
+  "epochs": 3
+}
